@@ -2,13 +2,17 @@
   "underlying_history": {
     "KXBTC15M": [
       59733.53,
-      59701.58
+      59701.58,
+      59665.34,
+      59664.1
     ],
     "KXETH15M": [
       1669.06,
       1669.33,
       1669.6,
-      1668.94
+      1668.94,
+      1668.04,
+      1667.96
     ],
     "KXSOL15M": [
       118.39,
@@ -20,7 +24,9 @@
     ],
     "KXXRP15M": [
       0.93739,
-      0.93704
+      0.93704,
+      0.93648,
+      0.93653
     ]
   },
   "current_ticker": {
@@ -29,11 +35,22 @@
     "KXSOL15M": "KXSOL15M-26OCT062315-15",
     "KXXRP15M": "KXXRP15M-26DEC021130-30"
   },
-  "positions": {},
+  "positions": {
+    "KXBTC15M-26DEC021130-30": {
+      "side": "no",
+      "entry_price": 52,
+      "objetivo": 77,
+      "corte": 32,
+      "entry_time": "2026-12-02T16:15:57Z",
+      "underlying_entry": 59664.1,
+      "series": "KXBTC15M",
+      "signaled": false
+    }
+  },
   "last_ask": {
     "KXETH15M": {
-      "yes": 41,
-      "no": 60
+      "yes": 40,
+      "no": 61
     },
     "KXBTC15M": {
       "yes": 59,
